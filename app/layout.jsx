@@ -1,4 +1,6 @@
+import Script from 'next/script';
 import FontLicenses from './font-licenses';
+import { SiteFooter, SiteHeader } from './site-chrome';
 import { practiceName } from './practice';
 import './globals.css';
 
@@ -16,8 +18,11 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body>
+        <SiteHeader />
         {children}
+        <SiteFooter />
         <FontLicenses />
+        <Script src="/scripts/mobile-navigation.js" />
       </body>
     </html>
   );
