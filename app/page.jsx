@@ -95,17 +95,21 @@ export default function Home() {
       </section>
 
       <section className="shell about" id="about" aria-labelledby="about-title">
+        <figure className="about-portrait">
+          <img src="/images/portrait-illustration.webp" alt="Painted portrait of a woman in a sage-green blouse." width="960" height="720" loading="lazy" decoding="async" />
+          <figcaption>AI-generated illustration</figcaption>
+        </figure>
         <div className="about-copy">
           <h2 id="about-title">Meet Asha</h2>
           <p>Asha is a psychologist with a master’s degree in applied psychology. She helps young people explore their options, understand what matters to them, and make their own decisions.</p>
-        </div>
-        <div className="about-experience">
-          <h3>Background &amp; experience</h3>
-          <ul>
-            <li>Career guidance and emotional counselling</li>
-            <li>Life-skills education</li>
-            <li>Workshops for children and parents</li>
-          </ul>
+          <div className="about-experience">
+            <h3>Background &amp; experience</h3>
+            <ul>
+              <li>Career guidance and emotional counselling</li>
+              <li>Life-skills education</li>
+              <li>Workshops for children and parents</li>
+            </ul>
+          </div>
         </div>
       </section>
 
