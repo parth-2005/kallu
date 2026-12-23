@@ -1,12 +1,16 @@
 import Script from 'next/script';
 import FontLicenses from './font-licenses';
 import { SiteFooter, SiteHeader } from './site-chrome';
+import { metadataBase, pageMetadata } from './page-metadata';
 import { practiceName } from './practice';
 import './globals.css';
 
 export const metadata = {
-  title: `${practiceName} | Career Guidance & Personal Growth`,
-  description: 'Career guidance, personal growth, and support for families and schools.',
+  ...pageMetadata(
+    `${practiceName} | Career Guidance & Personal Growth`,
+    'Career guidance, personal growth, and support for families and schools.',
+  ),
+  metadataBase,
   robots: { index: false, follow: false },
 };
 
@@ -16,7 +20,7 @@ export const viewport = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en" id="top">
       <body>
         <SiteHeader />
         {children}

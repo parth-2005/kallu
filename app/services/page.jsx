@@ -1,9 +1,10 @@
+import { pageMetadata } from '../page-metadata';
 import { BookCallLink } from '../site-chrome';
 
-export const metadata = {
-  title: 'Services | Aatmann',
-  description: 'Explore career guidance, personal growth sessions, parent consultations, and school workshops with Asha.',
-};
+export const metadata = pageMetadata(
+  'Services | Aatmann',
+  'Explore career guidance, personal growth sessions, parent consultations, and school workshops with Asha.',
+);
 
 const services = [
   {
@@ -20,14 +21,14 @@ const services = [
     title: 'Personal growth',
     fit: 'You’re settling into a new environment, finding it hard to speak up, or working through everyday stress and change.',
     session: 'Bring a situation you’d like to look at more closely. Together you can explore what feels difficult and choose one change to try.',
-    detail: 'The focus is confidence, everyday stress, and life transitions. If you’re looking for therapy or a clinical assessment, ask Asha about suitable support before arranging a session.',
+    detail: 'The focus is confidence, everyday stress, and life transitions.',
   },
   {
     id: 'parents',
     category: 'For parents and caregivers',
     title: 'Parent guidance',
     fit: 'You want to support a teenager through a transition or help them weigh a decision while giving them room to make it.',
-    session: 'Parents can start with an introductory call. Use it to ask about the right kind of support, who should join a follow-up, and how Asha handles consent and sharing information with parents.',
+    session: 'Parents can book an introductory call to discuss the decision or change their teenager is facing and who should join a follow-up session.',
   },
   {
     id: 'schools',
@@ -66,13 +67,28 @@ export default function ServicesPage() {
               <h3>What to expect</h3>
               <p>{session}</p>
               {detail && <p>{detail}</p>}
+              {id === 'personal-growth' && <a href="/policies#scope">Scope of support</a>}
+              {id === 'parents' && <a href="/policies#under-18">Privacy and consent for under-18s</a>}
             </div>
           </section>
         ))}
         <section className="guide-row" id="session-details" aria-labelledby="session-details-title">
           <h2 id="session-details-title">Sessions &amp; fees</h2>
           <div className="guide-copy">
-            <p>Use the introductory call to ask about the format, duration, and fees for working together before deciding on a follow-up session. The booking calendar shows available times for the introductory call.</p>
+            <dl className="session-facts">
+              <div>
+                <dt>Format</dt>
+                <dd>Online sessions are the planned starting point.</dd>
+              </div>
+              <div>
+                <dt>Availability</dt>
+                <dd>The booking calendar shows available times for the introductory call.</dd>
+              </div>
+              <div>
+                <dt>Follow-up sessions</dt>
+                <dd>Confirm the duration and fee before booking a follow-up.</dd>
+              </div>
+            </dl>
             <BookCallLink className="button-primary" />
           </div>
         </section>

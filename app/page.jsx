@@ -1,4 +1,3 @@
-import { practiceName } from './practice';
 import { BookCallLink } from './site-chrome';
 
 const services = [
@@ -47,10 +46,10 @@ function ServiceCard({ service }) {
           <div className="path-links">
             <BookCallLink className="path-booking" label="Book a Call" />
             <a className="text-link" href={`/services#${service.section}`}>
-              {service.theme === 'family' ? 'See parent guidance' : 'See service details'} <span aria-hidden="true">↗</span>
+              {service.theme === 'family' ? 'See parent guidance' : 'See service details'}
             </a>
             {service.theme === 'family' && (
-              <a className="text-link" href="/services#schools">See workshops <span aria-hidden="true">↗</span></a>
+              <a className="text-link" href="/services#schools">See workshops</a>
             )}
           </div>
         </div>
@@ -90,55 +89,44 @@ export default function Home() {
         <h2 id="first-call-title">What to expect on your first call</h2>
         <ol className="call-steps">
           <li><strong>Tell Asha what brought you here.</strong> Start with a decision, a change you’re navigating, or a question about support.</li>
-          <li><strong>Ask about working together.</strong> You can ask which service fits, who should join a session, and what it would involve.</li>
-          <li><strong>Decide on a next step.</strong> Talk through what might help and whether you’d like to arrange a session.</li>
+          <li><strong>Explore your options.</strong> Talk through which service fits and who might join a follow-up session.</li>
+          <li><strong>Decide on a next step.</strong> Take time to decide whether you’d like to arrange a session.</li>
         </ol>
       </section>
 
       <section className="shell about" id="about" aria-labelledby="about-title">
-        <figure className="about-portrait">
-          <img src="/images/portrait-illustration.webp" alt="Painted portrait of a woman in a sage-green blouse." width="960" height="720" loading="lazy" decoding="async" />
-          <figcaption>AI-generated illustration</figcaption>
-        </figure>
         <div className="about-copy">
           <h2 id="about-title">Meet Asha</h2>
-          <p>A psychologist with a master’s degree in applied psychology, she has worked in career guidance, emotional counselling, and life-skills education. She has also led workshops for children and parents.</p>
-          <div className="practice-purpose">
-            <h3>What guides the practice</h3>
-            <p>Asha helps young people understand what matters to them, explore their options, and make their own decisions. Her goal is for them to carry that confidence into future choices, with support from the adults around them.</p>
-          </div>
+          <p>Asha is a psychologist with a master’s degree in applied psychology. She helps young people explore their options, understand what matters to them, and make their own decisions.</p>
+        </div>
+        <div className="about-experience">
+          <h3>Background &amp; experience</h3>
+          <ul>
+            <li>Career guidance and emotional counselling</li>
+            <li>Life-skills education</li>
+            <li>Workshops for children and parents</li>
+          </ul>
         </div>
       </section>
 
       <section className="shell questions" id="questions" aria-labelledby="questions-title">
-        <div>
-          <h2 id="questions-title">Before you begin</h2>
-          <p>A few things you might want to know.</p>
-        </div>
+        <h2 id="questions-title">Before you begin</h2>
         <div className="answers">
           <details>
-            <summary>Who is this for?</summary>
-            <p>{practiceName} is for teenagers and young adults considering a study or career decision or looking for personal growth support. Parents and schools can also discuss ways to support young people.</p>
+            <summary>Do I need to prepare anything for the call?</summary>
+            <p>Come with a question or an example of a decision you’re facing. It’s fine to reach out while you’re still figuring out what kind of support would help.</p>
           </details>
           <details>
             <summary>Can a parent start the conversation?</summary>
-            <p>Parents can use the introductory call to ask about support for their teenager and discuss whether the teenager or a parent should join a follow-up session.</p>
+            <p>Yes. A parent can book the introductory call to discuss support for their teenager. See <a href="/services#parents">parent guidance</a> for what to bring.</p>
           </details>
           <details>
-            <summary>Do I need to prepare anything for the call?</summary>
-            <p>You can start with a question or an example of a decision you’re facing. It’s fine to reach out while you’re still figuring out what kind of support would help.</p>
+            <summary>Where can I find session details?</summary>
+            <p>See <a href="/services#session-details">Sessions &amp; fees</a> for the current format and what to confirm before booking a follow-up.</p>
           </details>
           <details>
-            <summary>Can schools discuss a workshop?</summary>
-            <p>School staff can use the introductory call to share the students’ age group, the topic they have in mind, and when they’d like to hold a workshop.</p>
-          </details>
-          <details>
-            <summary>Will sessions be online?</summary>
-            <p>Online sessions are the planned starting point. The booking page shows available times for a call.</p>
-          </details>
-          <details>
-            <summary>Will there be career assessments?</summary>
-            <p>Career assessments are planned for a later phase. The initial focus is on conversations and guidance.</p>
+            <summary>What if I need to change my call?</summary>
+            <p>Use the link in your booking confirmation. See <a href="/policies#appointments">appointment changes</a> for more details.</p>
           </details>
         </div>
       </section>
